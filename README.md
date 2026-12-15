@@ -5,6 +5,7 @@ My personal agent skills, one folder each under [.claude/skills](.claude/skills)
 | Skill | Use |
 | --- | --- |
 | `apprentice` | A teaching session: I show how I do something, the agent records it in the skills |
+| `briefing` | Frames a request for someone without my context: what is not up for debate, what is open, and what to do in each case |
 | `checking-perspectives` | Tries a design others will use from each party's side, to find friction before it settles |
 | `experimenting` | Decides a fork between approaches by trying it, with evidence instead of guesses |
 | `maintaining-skills` | How to write and revise agent skills so they improve an agent's judgment |
